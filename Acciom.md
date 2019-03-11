@@ -1,35 +1,29 @@
 # Introduction
 __________________
 
-Acciom is a data quality assurance tool , efficient enough to qualify your data against various quality parameters. Quality parameters include completeness, consistency, uniqueness, validity, accuracy . Quality tests can be executed against various types of data source like postgress, mysql, sql server, Amazon Redshift(Datawarehouse software) etc. Systems running Data Migrations, ETLs are the right audience to product.
+Acciom is a data quality assurance tool , efficient enough to qualify your data against various quality parameters. Quality parameters include completeness, consistency, uniqueness, validity, accuracy . Quality qualifying tests can be executed against various types of data sources like postgress, mysql, sql server, Amazon Redshift(Datawarehouse software) etc. Systems running Data Migrations, ETLs are the right audience to product.
 
-## Day to day challenges
-________________________
-* Inaccurate analysis
+## Challenges faced for data quality qualification
+____________________________________________________
+* Inaccurate analytical results
 * Time consumption
 * Cost 
-* 
+* Manual testers compromise data quality by following data sampling method.
+* Dependency on SQL query skills .
+
 ## The 4 Vs of Acciom
+_______________________
 * **Volume** refers to the tremendous volume of the data.
 * **Velocity** means that data are being formed at an unprecedented speed and must be dealt with in a timely manner.
 * **Variety** indicates that big data has all kinds of data types, and this diversity divides the data into structured data and unstructured data.
 * **Value** that data brings in for a business.
 
-**Day to Day Challenges**
-_________________________
-
-As amount of data grows , what grows simultaneously is the difficulty to ensure that data lying is good enough to be leveraged by a wider range of users to support a greater number of decisions that impact the bottom line every day. 
-
-* Slow running sql queries
-* Handling Complex queries
-* Ability to write complex query
-* Comparing row to row by naked eye very exhaustive
-* generally manual testers move forward by sampling which doesn't provide good quality assurance .
-
-** How does Acciom helps **
-* Leave query building to us 
+## ** How does Acciom helps **
+____________________________
 * 99.9% efficiency 
-* Fully automated quality tests
+* Faster results
+* Leave query building to us 
+* Supports heterogenous databases
 
 ## Use Cases
 ________________
