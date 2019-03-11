@@ -17,7 +17,7 @@ Acciom is a data quality assurance tool , efficient enough to qualify your data 
 * **Variety** indicates that big data has all kinds of data types, and this diversity divides the data into structured data and unstructured data.
 * **Value** that data brings in for a business.
 
-## ** How does Acciom helps **
+## How does Acciom helps ?
 
 * 99.9% efficiency 
 * Faster results
@@ -53,13 +53,13 @@ Acciom is a data quality assurance tool , efficient enough to qualify your data 
 * * * Count Check
 * * * Duplicate Check
 * * * Null Check
-* * Accuracy
+* * **Accuracy**
 * * * Field-to-Field Comparison.
-* * Validity
+* * **Validity**
 * * * DDL Check
 * * * Constraint Check
 
-## **Architecture**
+## Architecture
 __________________
 
 
