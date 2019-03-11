@@ -70,8 +70,11 @@ Below are the main components
 * Rest API Layer
 * * Rest Api layer is the abstraction to the core services and gives flexibity for 3rd party integration.
 * Core MicroServices
+* *  These services intends to create task queues, queues manager .
 * Workflow Services
+* * Task executors,Task Schedulers 
 * Logging 
+* * Centralized logging service.
 
 
 
