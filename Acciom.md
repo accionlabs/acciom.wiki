@@ -1,8 +1,14 @@
-#Introduction
+# Introduction
 __________________
 
 Acciom is a data quality assurance tool , efficient enough to qualify your data against various quality parameters. Quality parameters include completeness, consistency, uniqueness, validity, accuracy . Quality tests can be executed against various types of data source like postgress, mysql, sql server, Amazon Redshift(Datawarehouse software) etc. Systems running Data Migrations, ETLs are the right audience to product.
 
+## Day to day challenges
+________________________
+* Inaccurate analysis
+* Time consumption
+* Cost 
+* 
 ## The 4 Vs of Acciom
 * **Volume** refers to the tremendous volume of the data.
 * **Velocity** means that data are being formed at an unprecedented speed and must be dealt with in a timely manner.
