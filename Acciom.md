@@ -62,6 +62,13 @@ Acciom is a data quality assurance tool , efficient enough to qualify your data 
 ## Architecture
 __________________
 
+Below are the main components
+* User Interface
+* Identity Service
+* Rest API Layer
+* Core MicroServices
+* Workflow Services
+* Logging 
 
 
 
