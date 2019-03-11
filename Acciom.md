@@ -42,13 +42,13 @@ Acciom is a data quality assurance tool , efficient enough to qualify your data 
 * Acciom user prompted for credentials
 * On successful authentication session token is issued and user is redirected to home page.
 * All the suites save by user are displayed .
-* User can run single quality check or all checks.
+* User can run single quality check or all checks .
 * UI displays the result of each quality parameter in different colors
     Test Case Pass: Blue
     Test Case Fail: Red
     Test Case waiting: Orange
     Test Case Error: White
-* Verify current system qualifies data for below parameters
+* Verify current system is capable of qualifying data for below parameters
 * * **Completeness** 
 * * * Count Check
 * * * Duplicate Check
