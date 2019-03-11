@@ -1,4 +1,4 @@
-**Introduction**
+### **Introduction**
 __________________
 
 Acciom is a data quality assurance tool , efficient enough to qualify your data against various quality parameters. Quality parameters include completeness, consistency, uniqueness, validity, accuracy . Quality tests can be executed against various types of data source like postgress, mysql, sql server, Amazon Redshift(Datawarehouse software) etc.
@@ -19,21 +19,21 @@ As amount of data grows , what grows simultaneously is the difficulty to ensure 
 * 99.9% efficiency 
 * Fully automated quality tests
 
-**Use Cases**
+## Use Cases
 ________________
 
-# New Acciom user
+### New Acciom user
 * User Register by filling the required credentials
 * If email-id already registered then throw appropriate error 
 * If registered successfully then redirects to login page.
 
-# Test Suite Upload
+### Test Suite Upload
 * Acciom user prompted for credentials
 * On successful authentication session token is issued and user is redirected to file upload page.
 * User uploads excel 
 * On Successful upload , user can run the suite.
 
-# Test Suite Run
+### Test Suite Run
 * Acciom user prompted for credentials
 * On successful authentication session token is issued and user is redirected to home page.
 * All the suites save by user are displayed .
@@ -44,7 +44,7 @@ ________________
     Test Case waiting: Orange
     Test Case Error: White
 
-**Architecture**
+## **Architecture**
 __________________
 
 
