@@ -64,8 +64,11 @@ __________________
 
 Below are the main components
 * User Interface
+* * User Interface for the product which can be used by testers for qualifying the data.
 * Identity Service
+* * This service intends do authorization and authentication . Issuing tokens.
 * Rest API Layer
+* * Rest Api layer is the abstraction to the core services and gives flexibity for 3rd party integration.
 * Core MicroServices
 * Workflow Services
 * Logging 
