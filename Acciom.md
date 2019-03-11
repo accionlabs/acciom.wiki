@@ -14,6 +14,8 @@ As amount of data grows , what grows simultaneously is the difficulty to ensure 
 * Comparing row to row by naked eye very exhaustive
 * generally manual testers move forward by sampling which doesn't provide good quality assurance .
 
+** How does Acciom helps **
+
 
 **Use Cases**
 ________________
