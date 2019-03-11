@@ -27,15 +27,18 @@ ________________
 * If email-id already registered then throw appropriate error 
 * If registered successfully then redirects to login page.
 
-#### Test Suite Upload
+# Test Suite Upload
 * Acciom user prompted for credentials
 * On successful authentication session token is issued and user is redirected to file upload page.
-Next user upload the Test Suite,service parse the suite and stores in DB and also return 
-success message to the UI.Once user execute the Test Suite,in service it loop through the Test Suite and execute each Test Cases.
-If Test Case is Null check or Count Check or Duplicate or DDL Check,service calls the particular function,it perform the check and generate their results which stores in DB.
-If Test Case is Data Validation,in a service,spark is called through subprocess  which perform the check and return result to the service then service stores result in DB.
-Service calls the DB,and return the result to the UI.
-UI displays the result of each Test Case in different colours
+* User uploads excel 
+* On Successful upload , user can run the suite.
+
+# Test Suite Run
+* Acciom user prompted for credentials
+* On successful authentication session token is issued and user is redirected to home page.
+* All the suites save by user are displayed .
+* User can run single testcase or all cases.
+* UI displays the result of each Test Case in different colours
     Test Case Pass: Blue
     Test Case Fail: Red
     Test Case waiting: Orange
