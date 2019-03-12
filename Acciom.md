@@ -61,7 +61,7 @@ Acciom is a data quality assurance tool , efficient enough to qualify your data 
 
 ## Architecture
 __________________
-
+![Acciom Architecture](https://user-images.githubusercontent.com/47748879/54187496-b1020a80-44d3-11e9-8dc6-e112519ad4ec.png)
 Below are the main components
 * User Interface
 * * User Interface for the product which can be used by testers for qualifying the data.
