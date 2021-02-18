@@ -2,7 +2,7 @@
 Softwares to be Installed for Acciom:<br>
 1. Python 3.7+ <br>
 2. Spark 2.4.7 <br>
-3. mysql 8.0.16 <br>
+3. Postgres <br>
 
 ##  **Installing Python**<br>
 Open Terminal and type <br>
@@ -34,14 +34,10 @@ and then type <br>
 
 and you should see the spark-shell pop-up. This confirm spark is running in the system.
 
-## Installing Mysql <br>
+## Installing Postgres <br>
 `$ sudo apt update`<br>
 
-`$ sudo apt install mysql-server ` <br>
 
-`$ sudo mysql_secure_installation`<br>
-
-the next prompt will be to set a password for the MySQL root user. Enter and then confirm a secure password of your choice.<br>
 
 ## Installing
 ## Steps to Setup Acciom: <br>
