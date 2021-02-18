@@ -1,6 +1,6 @@
 ## Prerequisites <br>
 Softwares to be Installed for Acciom:<br>
-1. python 3.7.3 <br>
+1. Python 3.7+ <br>
 2. Spark 2.4.7 <br>
 3. mysql 8.0.16 <br>
 
@@ -32,7 +32,7 @@ and then type <br>
 
 `$ ./spark-shell` <br>
 
-and you should see the spark-shell pop up. This confirm spark is running in the system.
+and you should see the spark-shell pop-up. This confirm spark is running in the system.
 
 ## Installing Mysql <br>
 `$ sudo apt update`<br>
